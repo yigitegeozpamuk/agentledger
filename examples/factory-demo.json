@@ -1,0 +1,599 @@
+{
+  "scope": {
+    "orgId": "demo-org",
+    "factoryProjectId": "northstar-lab"
+  },
+  "prices": {
+    "demo/curie": {
+      "input": "2.500",
+      "output": "10.000"
+    }
+  },
+  "workItems": [
+    {
+      "id": "issue-1049",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1049",
+        "url": "https://github.com/northstar-lab/relay/issues/1049"
+      }
+    },
+    {
+      "id": "issue-1037",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1037",
+        "url": "https://github.com/northstar-lab/relay/issues/1037"
+      }
+    },
+    {
+      "id": "issue-1042",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1042",
+        "url": "https://github.com/northstar-lab/relay/issues/1042"
+      }
+    },
+    {
+      "id": "issue-1051",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1051",
+        "url": "https://github.com/northstar-lab/relay/issues/1051"
+      }
+    },
+    {
+      "id": "issue-1054",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1054",
+        "url": "https://github.com/northstar-lab/relay/issues/1054"
+      }
+    },
+    {
+      "id": "issue-1056",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1056",
+        "url": "https://github.com/northstar-lab/relay/issues/1056"
+      }
+    },
+    {
+      "id": "issue-1058",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1058",
+        "url": "https://github.com/northstar-lab/relay/issues/1058"
+      }
+    },
+    {
+      "id": "issue-1060",
+      "externalSource": {
+        "integrationId": "synthetic",
+        "type": "issue",
+        "externalId": "1060",
+        "url": "https://github.com/northstar-lab/relay/issues/1060"
+      }
+    }
+  ],
+  "runModels": [
+    {
+      "kickoffId": "demo-01-triage",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-02-plan",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-03-review",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-04-triage",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-05-plan",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-06-review",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-07-plan",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-08-review",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-09-plan",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-10-review",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-12-triage",
+      "model": "demo/curie"
+    },
+    {
+      "kickoffId": "demo-13-review",
+      "model": "demo/curie"
+    }
+  ],
+  "events": [
+    {
+      "id": "d0000000-0000-4000-8000-000000000001",
+      "actorId": "agent:thread-1",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1049"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-01-triage",
+        "sessionId": "session-1",
+        "threadId": "thread-1",
+        "role": "triage",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 120000,
+            "completionTokens": 28000,
+            "totalTokens": 148000
+          },
+          "steps": [
+            {
+              "promptTokens": 120000,
+              "completionTokens": 28000,
+              "totalTokens": 148000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:01:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000002",
+      "actorId": "agent:thread-2",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1049"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-02-plan",
+        "sessionId": "session-2",
+        "threadId": "thread-2",
+        "role": "plan",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 190000,
+            "completionTokens": 60000,
+            "totalTokens": 250000
+          },
+          "steps": [
+            {
+              "promptTokens": 190000,
+              "completionTokens": 60000,
+              "totalTokens": 250000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:02:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000003",
+      "actorId": "agent:thread-3",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1049"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-03-review",
+        "sessionId": "session-3",
+        "threadId": "thread-3",
+        "role": "review",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 80000,
+            "completionTokens": 22000,
+            "totalTokens": 102000
+          },
+          "steps": [
+            {
+              "promptTokens": 80000,
+              "completionTokens": 22000,
+              "totalTokens": 102000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:03:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000004",
+      "actorId": "agent:thread-4",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1037"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-04-triage",
+        "sessionId": "session-4",
+        "threadId": "thread-4",
+        "role": "triage",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 90000,
+            "completionTokens": 13000,
+            "totalTokens": 103000
+          },
+          "steps": [
+            {
+              "promptTokens": 90000,
+              "completionTokens": 13000,
+              "totalTokens": 103000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:04:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000005",
+      "actorId": "agent:thread-5",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1037"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-05-plan",
+        "sessionId": "session-5",
+        "threadId": "thread-5",
+        "role": "plan",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 100000,
+            "completionTokens": 23000,
+            "totalTokens": 123000
+          },
+          "steps": [
+            {
+              "promptTokens": 100000,
+              "completionTokens": 23000,
+              "totalTokens": 123000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:05:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000006",
+      "actorId": "agent:thread-6",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1037"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-06-review",
+        "sessionId": "session-6",
+        "threadId": "thread-6",
+        "role": "review",
+        "reason": "complete",
+        "usage": {
+          "status": "unreported"
+        }
+      },
+      "occurredAt": "2026-01-05T12:06:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000007",
+      "actorId": "agent:thread-7",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1042"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-07-plan",
+        "sessionId": "session-7",
+        "threadId": "thread-7",
+        "role": "plan",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 48000,
+            "completionTokens": 27000,
+            "totalTokens": 75000
+          },
+          "steps": [
+            {
+              "promptTokens": 48000,
+              "completionTokens": 27000,
+              "totalTokens": 75000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:07:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000008",
+      "actorId": "agent:thread-8",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1042"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-08-review",
+        "sessionId": "session-8",
+        "threadId": "thread-8",
+        "role": "review",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 62000,
+            "completionTokens": 7000,
+            "totalTokens": 69000
+          },
+          "steps": [
+            {
+              "promptTokens": 62000,
+              "completionTokens": 7000,
+              "totalTokens": 69000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:08:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000009",
+      "actorId": "agent:thread-9",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1051"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-09-plan",
+        "sessionId": "session-9",
+        "threadId": "thread-9",
+        "role": "plan",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 80000,
+            "completionTokens": 12000,
+            "totalTokens": 92000
+          },
+          "steps": [
+            {
+              "promptTokens": 80000,
+              "completionTokens": 12000,
+              "totalTokens": 92000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:09:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000010",
+      "actorId": "agent:thread-10",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1054"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-10-review",
+        "sessionId": "session-10",
+        "threadId": "thread-10",
+        "role": "review",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 56000,
+            "completionTokens": 11000,
+            "totalTokens": 67000
+          },
+          "steps": [
+            {
+              "promptTokens": 56000,
+              "completionTokens": 11000,
+              "totalTokens": 67000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:10:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000011",
+      "actorId": "agent:thread-11",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1056"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-11-plan",
+        "sessionId": "session-11",
+        "threadId": "thread-11",
+        "role": "plan",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 88000,
+            "completionTokens": 9000,
+            "totalTokens": 97000
+          },
+          "steps": [
+            {
+              "promptTokens": 88000,
+              "completionTokens": 9000,
+              "totalTokens": 97000
+            }
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:11:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000012",
+      "actorId": "agent:thread-12",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1058"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-12-triage",
+        "sessionId": "session-12",
+        "threadId": "thread-12",
+        "role": "triage",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 20000,
+            "completionTokens": 10000,
+            "totalTokens": 30000
+          },
+          "steps": [
+            {
+              "promptTokens": 20000,
+              "completionTokens": 10000,
+              "totalTokens": 30000
+            }
+          ],
+          "sharedWithKickoffIds": [
+            "demo-13-review"
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:12:00.000Z"
+    },
+    {
+      "id": "d0000000-0000-4000-8000-000000000013",
+      "actorId": "agent:thread-13",
+      "actorType": "agent",
+      "action": "factory.run.ended",
+      "targets": [
+        {
+          "type": "work_item",
+          "id": "issue-1060"
+        }
+      ],
+      "metadata": {
+        "kickoffId": "demo-13-review",
+        "sessionId": "session-13",
+        "threadId": "thread-13",
+        "role": "review",
+        "reason": "complete",
+        "usage": {
+          "status": "recorded",
+          "stepCount": 1,
+          "totals": {
+            "promptTokens": 20000,
+            "completionTokens": 10000,
+            "totalTokens": 30000
+          },
+          "steps": [
+            {
+              "promptTokens": 20000,
+              "completionTokens": 10000,
+              "totalTokens": 30000
+            }
+          ],
+          "sharedWithKickoffIds": [
+            "demo-12-triage"
+          ]
+        }
+      },
+      "occurredAt": "2026-01-05T12:13:00.000Z"
+    }
+  ]
+}

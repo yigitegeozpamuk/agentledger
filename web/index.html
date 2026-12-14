@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Review estimated AI model spend by issue from Mastra Factory audit events or normalized run data.">
+  <meta name="color-scheme" content="light">
+  <title>Issue costs · AgentLedger</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="wordmark" href="/" aria-label="AgentLedger home"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>AgentLedger</a>
+      <span class="local"><span aria-hidden="true"></span>Local workspace</span>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <p class="section-label">Cost attribution</p>
+        <h1 id="page-title">Issue costs</h1>
+        <p class="subtitle">Review estimated model spend and pricing coverage across issues.</p>
+      </div>
+      <div class="actions">
+        <button id="import" class="button primary" type="button"><span class="upload-icon" aria-hidden="true">↑</span> Import JSON</button>
+        <button id="demo" class="button quiet" type="button">Load demo</button>
+        <input id="file" type="file" accept=".json,application/json" hidden>
+      </div>
+    </section>
+    <div id="status" class="status" role="status" aria-live="polite" aria-atomic="true">Loading the synthetic demo…</div>
+    <noscript><p>Enable JavaScript to analyze files in your browser.</p></noscript>
+    <section id="results" aria-label="Cost report" hidden>
+      <div class="summary">
+        <div class="summary-cost">
+          <div class="source-line"><span id="source" class="source"></span><span id="format" class="format"></span></div>
+          <h2>Estimated known cost <span class="currency">USD</span></h2>
+          <div id="known-cost" class="total">—</div>
+          <p id="cost-detail" class="summary-detail"></p>
+        </div>
+        <div class="summary-coverage">
+          <h2>Pricing coverage</h2>
+          <p id="coverage-count" class="coverage-count"></p>
+          <progress id="coverage-bar" value="0" max="1" aria-label="Pricing coverage"></progress>
+          <p id="coverage-detail" class="summary-detail"></p>
+        </div>
+      </div>
+      <div id="audit-notice" class="notice" hidden>More Factory audit pages are available. Import the remaining pages for a complete period.</div>
+      <section id="budget-summary" class="budget-summary" aria-labelledby="budget-title" hidden>
+        <div><h2 id="budget-title">Project budget</h2><p id="budget-period" class="muted"></p></div>
+        <div><p id="budget-cost"></p><p id="budget-status" class="muted"></p><p id="budget-alerts" class="muted"></p></div>
+      </section>
+      <div class="workspace">
+        <section class="issues" aria-labelledby="issues-title">
+          <div class="section-head">
+            <div><h2 id="issues-title">Issue breakdown</h2><p id="issue-count" class="muted"></p></div>
+            <button id="export" class="button secondary" type="button"><span aria-hidden="true">↓</span> Export report</button>
+          </div>
+          <div class="filters">
+            <label for="search">Filter issues</label>
+            <input id="search" type="search" placeholder="Issue or project">
+            <label for="coverage-filter">Pricing</label>
+            <select id="coverage-filter"><option value="all">All coverage</option><option value="incomplete">Has unpriced runs</option><option value="complete">Fully priced</option></select>
+          </div>
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Issue cost table">
+            <table>
+              <thead><tr><th scope="col">Issue / card</th><th scope="col" class="numeric">Known USD</th><th scope="col" class="numeric">Reported tokens</th><th scope="col" class="numeric">Priced runs</th></tr></thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <div id="pagination" class="pagination" hidden>
+            <span id="row-range"></span>
+            <button id="previous" class="button secondary" type="button">Previous</button>
+            <button id="next" class="button secondary" type="button">Next</button>
+          </div>
+        </section>
+        <aside class="exceptions" aria-labelledby="exceptions-title">
+          <h2 id="exceptions-title">Needs review</h2>
+          <p id="exceptions-intro" class="muted"></p>
+          <div id="exceptions-list"></div>
+          <p id="duplicate-detail" class="duplicates" hidden></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>AgentLedger</span><span>Files are processed in this browser.</span></footer>
+</body>
+</html>

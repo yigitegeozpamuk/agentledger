@@ -1,0 +1,44 @@
+node_modules/
+*.tgz
+output/playwright/
+.DS_Store
+
+# Local databases and SQLite sidecars
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.sqlite-journal
+*.sqlite3
+*.sqlite3-shm
+*.sqlite3-wal
+*.sqlite3-journal
+*.db
+*.db-shm
+*.db-wal
+*.db-journal
+
+# Local credentials and keys
+.env
+.env.*
+!.env.example
+.envrc
+.npmrc
+.netrc
+.auth/
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Audit inputs, workspace configuration and generated reports
+private/
+private-reports/
+*.private.json
+live-runs.json
+local-usage.json
+factory-config.json
+factory-input.json
+factory-report.json
+project.json
+workspace.json
+synthetic-workspace.json

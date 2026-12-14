@@ -1,0 +1,15 @@
+{
+  "name": "@agentledger/sdk",
+  "version": "0.3.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Issue-level cost attribution for Mastra Factory audit events",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "types": "./index.d.mts",
+  "exports": {
+    ".": { "types": "./index.d.mts", "import": "./index.mjs", "default": "./index.mjs" }
+  },
+  "files": ["*.mjs", "*.d.mts", "README.md", "LICENSE"],
+  "sideEffects": false
+}

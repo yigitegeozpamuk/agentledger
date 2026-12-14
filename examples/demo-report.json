@@ -1,0 +1,60 @@
+{
+  "currency": "USD",
+  "uniqueRuns": 5,
+  "duplicateRuns": 0,
+  "estimatedKnownCostUSD": "1.150000000",
+  "complete": false,
+  "unknownRuns": [
+    {
+      "project": "demo/team",
+      "issue": "102",
+      "runId": "unknown",
+      "reason": "unreported"
+    },
+    {
+      "project": "demo/team",
+      "issue": null,
+      "runId": "shared",
+      "reason": "unsplittable"
+    }
+  ],
+  "issues": [
+    {
+      "project": "demo/team",
+      "issue": "101",
+      "runs": 2,
+      "pricedRuns": 2,
+      "reportedInputTokens": "140000",
+      "reportedOutputTokens": "30000",
+      "estimatedKnownCostUSD": "0.650000000",
+      "complete": true,
+      "unknownReasons": {}
+    },
+    {
+      "project": "demo/team",
+      "issue": "102",
+      "runs": 2,
+      "pricedRuns": 1,
+      "reportedInputTokens": "80000",
+      "reportedOutputTokens": "30000",
+      "estimatedKnownCostUSD": "0.500000000",
+      "complete": false,
+      "unknownReasons": {
+        "unreported": 1
+      }
+    },
+    {
+      "project": "demo/team",
+      "issue": null,
+      "runs": 1,
+      "pricedRuns": 0,
+      "reportedInputTokens": "0",
+      "reportedOutputTokens": "0",
+      "estimatedKnownCostUSD": "0.000000000",
+      "complete": false,
+      "unknownReasons": {
+        "unsplittable": 1
+      }
+    }
+  ]
+}

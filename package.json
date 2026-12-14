@@ -1,0 +1,27 @@
+{
+  "name": "agentledger",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.mjs examples/demo.json",
+    "start": "node src/server.mjs",
+    "typecheck": "tsc -p tsconfig.json",
+    "live": "node mastra-live.mjs",
+    "ledger": "node src/workspace-cli.mjs",
+    "demo:workspace": "node examples/workspace-demo.mjs"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.134",
+    "@mastra/core": "^1.89.0"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "zod": "^4.0.0"
+  },
+  "license": "MIT"
+}
